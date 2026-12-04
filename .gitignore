@@ -1,0 +1,27 @@
+# MATLAB & Simulink
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+*.slxp
+slprj/
+codegen/
+sccprj/
+*.mat
+*.fig
+
+# LaTeX (if docs/papers are added later)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Python / Misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
